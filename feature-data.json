@@ -1,0 +1,1850 @@
+{
+  "version": "5.0.0",
+  "source": "LaserLlama_Alternate_Blood_Hunter_v2.2.0_WIS-v4_Plutonium.json",
+  "features": [
+    {
+      "level": 1,
+      "item": {
+        "name": "Hunter's Bane",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You have survived the Hunter&#x27;s Bane, a dark alchemical ritual that suffuses your blood with sinister magic, granting you the abilities of a Blood Hunter. At 1st level, you gain the following:</p><h3>Occult Lore</h3><p>This ritual has infused you with an instinctive knowledge of dark and vile creatures. You gain proficiency in either Arcana, Nature, or Religion. If you choose a skill that you are already proficient in, you instead add double your Proficiency Bonus to any ability checks you make with that skill.</p><h3>Sinister Insight</h3><p>The Hunter&#x27;s Bane has granted you an increased awareness of evil. As a bonus action, you can use this insight to analyze one creature you can see within 30 feet. Make a Wisdom ability check using the skill proficiency from the table below that corresponds to its creature type (DC equals 8 + its CR):</p><table><thead><tr><th>Skill</th><th>Creature Types</th></tr></thead><tbody><tr><td>Arcana</td><td>Aberrations, Dragons, Monstrosities</td></tr><tr><td>Nature</td><td>Beasts, Elementals, Oozes, Plants</td></tr><tr><td>Religion</td><td>Celestials, Fey, Fiends, Undead</td></tr></tbody></table><p>If you succeed on the check, you learn one characteristic of your choice from the list below: Armor Class, Highest Ability Score, Lowest Ability Score, All Special Senses, Resistances/Immunities/Vulnerabilities, or One Trait or Action from its stat block. If you fail, you can&#x27;t use this feature on that target again until you finish a long rest, or you damage it with a weapon attack or one of your Blood Rites.</p><p>If your choice doesn&#x27;t apply to that creature, your DM will reveal another characteristic or weakness to you, such as a troll&#x27;s Regeneration being stopped by fire damage.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 1"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 1,
+      "item": {
+        "name": "Weapon Mastery",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Shortswords and Scimitars.</p><p>Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Longbows and Shortbows.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 1"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Blood Rites",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>At 2nd level, you learn to harness the sinister magicks within your bloodstream to invoke the ancient power of feature type=LLABH:BR:</p><h3>Blood Rites Known</h3><p>At 2nd level, you know two Blood Rites of your choice from the list at the end of this class. When you reach certain Blood Hunter levels you learn additional Blood Rites, as shown in the Rites Known column of the Blood Hunter table.</p><p>You can invoke each Blood Rite you know once between each short or long rest at no cost. After that, you must make a Vital Sacrifice to use that Rite again.</p><p>Blood Rites can only be used against creatures with blood. However, when you make a Vital Sacrifice to empower a Rite, you can target any creature, regardless if it has blood or not.</p><p>Finally, whenever you gain a level, you can replace a single Blood Rite you know with another Blood Rite of your choice.</p><h3>Rite Die</h3><p>Many Blood Rites and class features use your Rite Die, which begins as a d4. At certain levels, the size of this Die grows, as shown in the Rite Die column of the Blood Hunter table. When you use a Rite Die, always roll it and use the result.</p><h3>Vital Sacrifice</h3><p>Some Blood Rites allow you to sacrifice your own life to fuel sinister effects. When you make a Vital Sacrifice, reduce both your maximum and current hit points by your Rite Die. This cannot be lessened in any way. At the end of each long rest, these reductions to your maximum hit points end.</p><p>If you have temporary hit points, you can reduce these in place of your current hit points. But you must always reduce your maximum hit points when you make a Vital Sacrifice.</p><h3>Saving Throws</h3><p>If a Blood Rite requires a creature to make a saving throw to resist its effects, you use your Rite save DC, as shown below:</p><h3>Rite save DC</h3><p>Below are the Blood Rites available to all Blood Hunters. If a Rite has a prerequisite Blood Hunter level you can learn that Rite at the same time you meet its prerequisite level.</p><p>Whenever you gain a level, you can choose one Blood Rite you know and replace it with a different Blood Rite of your choice for which you meet the prerequisites.</p><h3>Empowered Rites</h3><p>Some Blood Rites can be empowered for additional potency. To gain these empowered effects, you make a Vital Sacrifice when invoking the Blood Rite. This is in addition to any Vital Sacrifice to use the base Blood Rite.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Crimson Offering",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Starting 2nd level, you can infuse your weapons with the dark power in your blood. As a bonus action, you can make a Vital Sacrifice and let blood flow onto a weapon you are wielding. Choose acid, cold, fire, lightning, or poison damage. For 1 hour, that weapon is empowered with sinister energies, and whenever you deal damage with it, it deals bonus damage of the type you chose equal to your Rite Die.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "min(1, floor(@classes.alternate-blood-hunter.levels / 6))",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Extra Attack",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. Moreover, each time you invoke a Blood Rite that takes your action to use, you can use your bonus action on that same turn to make a weapon attack.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 5"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Grim Psychometry",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Your familiarity with dark magick allows you to sense the influence of similar evil curses. Beginning at 5th level, you can use alchemist&#x27;s supplies to cast the identify spell as a Ritual. When you do so, the alchemist&#x27;s supplies replace the spell&#x27;s material components. You also learn if the object is cursed, and the nature of that curse.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 5"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 6,
+      "item": {
+        "name": "Crimson Brand",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You can sear your foes with blood magic. Beginning at 6th level, you can use Crimson Offering once between each short or long rest without making a Vital Sacrifice.</p><p>Moreover, when you damage a creature with a Crimson Offering weapon, you can place a Crimson Brand upon its soul. Your Crimson Brand lasts until the creature dies or you Brand another creature. It can also be removed by a remove curse spell. While your Crimson Brand lasts, you gain the following benefits against that creature:</p><ul><li><p>You know its exact direction, so long as you both are on the same plane of existence. You are aware if it is on a different plane, but not which plane specifically.</p></li><li><p>Your Sinister Insight checks against it have advantage.</p></li><li><p>Each time it deals damage to you or a creature Friendly to you within 15 feet of you, it takes necrotic damage equal to your Rite Die.</p></li></ul><p>Once you place this Brand on a creature, you must finish a short or long rest before you can use it again. When you have no uses left you can make a Vital Sacrifice to use it again.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 6",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 9,
+      "item": {
+        "name": "Improved Psychometry",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When you reach 9th level, you can use alchemist&#x27;s supplies to cast the legend lore spell on an object or creature you touch, or on your current location. The target can have an evil, violent, or cursed history in place of legendary importance. Alchemist&#x27;s supplies replace the spell&#x27;s material components, and you must make a Vital Sacrifice in place of spending a spell slot.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 9"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 10,
+      "item": {
+        "name": "Dark Augmentation",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>The dark magic of the Hunter&#x27;s Bane has evolved, enhancing your physical abilities. Beginning at 10th level, whenever you make an ability check or saving throw using either Strength, Dexterity, or Constitution, you add a Rite Die to the result.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 10"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 11,
+      "item": {
+        "name": "Improved Crimson Offering",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You can assault body, mind, and spirit with your blood magic. Beginning at 11th level, when you use Crimson Offering, you can choose necrotic, psychic, or thunder as its damage type.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 11"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 11,
+      "item": {
+        "name": "Vital Control",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You have gained a greater measure of control over your blood magic. Also starting at 11th level, whenever you make a Vital Sacrifice, you can roll your Rite Die twice and choose which result to use for your hit point reduction.</p><p>Finally, once between each long rest when you would use a Blood Hunter feature that normally requires a Vital Sacrifice, you can use that feature without making the Vital Sacrifice. When using a feature would require two Vital Sacrifices, like empowering a Blood Rite that you have already used, this feature only allows you to forgo a single Vital Sacrifice.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 11",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "lr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 14,
+      "item": {
+        "name": "Crimson Anchor",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Starting at 14th level, if the creature marked by your Crimson Brand attempts to teleport or use magic to move, it must first make a Charisma saving throw. On a failure, that ability fails, and it takes necrotic damage equal to four Rite Dice.</p><p>Also, the damage dealt by your Crimson Brand is now two Rite Dice when the Branded target damages you or an ally.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 14"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 15,
+      "item": {
+        "name": "Hardened Soul",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Your experiences have hardened your mind against all but the most potent assaults. Starting at 15th level, whenever you are forced to make an Intelligence, Wisdom, or Charisma saving throw you gain a bonus to your roll equal to your Rite Die.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 15"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 20,
+      "item": {
+        "name": "Sanguine Mastery",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You have gained unparalleled mastery over the dark power of your blood magic, improving its potency while minimizing the sacrifices required. At 20th level, whenever you roll a Rite Die for a Blood Rite or another Blood Hunter ability, you roll your Rite Die twice and choose which result to use.</p><p>Finally, whenever you make a Vital Sacrifice, subtract your Wisdom modifier (minimum of 1) from the Vital Sacrifice roll before determining the reduction to your maximum and current hit points. Your Vital Sacrifice cannot go below 1.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 20"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "item": {
+        "name": "Spectral Nature",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You have tainted your soul with ghastly power. You require half the amount of sleep, food, and drink for the average member of your race.</p><p>Also, you can use a bonus action to enter a temporary Spectral State, which lasts until the end of your current turn. While in this state, you are resistant to all bludgeoning, piercing, and slashing damage from non-magical and non-silvered attacks, and you can move through solid objects and creatures as if they were difficult terrain. If you end your movement inside a creature or object, you are instantly shunted to the nearest unoccupied space, taking 1d10 force damage for every 5 feet you were shunted.</p><p>You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all uses when you finish a long rest. You can make a Vital Sacrifice to use this feature again.</p><p>At certain levels in this class, the duration of this Spectral State increases: at 7th level (1 minute), 13th level (1 hour), and at 18th level (indefinite). You can end this state as a bonus action.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 3",
+          "uses": {
+            "spent": 0,
+            "max": "max(1, @abilities.wis.mod)",
+            "recovery": [
+              {
+                "period": "lr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "item": {
+        "name": "Warrior of the Dawn",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Your blood magic is especially potent when used against the undead. When you use Sinister Insight to analyze Undead, you add your Rite Die to your ability check.</p><p>Also, when you use Crimson Offering, you can choose to empower your Crimson Offering with the signature magicks of your Order, granting you the following additional benefits:</p><ul><li><p>The bonus damage of Crimson Offering is radiant.</p></li><li><p>You gain resistance to necrotic damage.</p></li><li><p>The weapon sheds bright light in a 30-foot radius.</p></li></ul>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 3"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 7,
+      "item": {
+        "name": "Curse Specialist",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Your knowledge and experience with undead enhances the power of your blood magic. You can target any creature with your Blood Rites, even if it does not have blood in its veins.</p><p>In addition, at the end of each long rest you can choose one Blood Rite you know. You can invoke that Rite one additional time before you must make a Vital Sacrifice to use it again.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 7"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 13,
+      "item": {
+        "name": "Warrior Exorcist",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You use the power of blood magic to drive out the influence of extraplanar creatures. As a bonus action on your turn, you can choose one willing creature within 30 feet that can hear you that is Charmed, Frightened, or magically controlled, and instantly end one of the above effects on it.</p><p>If the creature that inflicted this condition is also within 30 feet, it must make a Wisdom saving throw. On a failure it takes radiant damage equal to four times your Rite Die, and half damage on a success.</p><p>You can use this feature once per short or long rest at no cost, after which, you must make a Vital Sacrifice to use it again.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 13",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 18,
+      "item": {
+        "name": "Sacrificial Offering",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You can sacrifice your own vitality to resist the grasp of death. When you would fall to 0 hit points but are not killed outright, you can make a special Vital Sacrifice that only reduces your maximum hit points, and fall to 1 hit point instead.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 18"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 18,
+      "item": {
+        "name": "Spectral Mastery",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You walk between the land of the living and the dead. For every 10 years that pass, you age 1 year, and you no longer need to sleep, eat, or drink. You gain the benefits of a long rest when you spend 6 hours performing only light activity.</p><p>Moreover, when you are in your Spectral State, you gain a flying speed equal to your walking speed and can hover.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 18"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 1,
+      "item": {
+        "name": "Blood Hunter Automation",
+        "type": "feat",
+        "img": "icons/magic/death/undead-ghost-scream-teal.webp",
+        "system": {
+          "description": {
+            "value": "<p>Controls for the persistent Blood Hunter automation module. Use native feature activities for normal play. Select target tokens before opening a targeted action.</p>"
+          },
+          "type": {
+            "value": "class"
+          },
+          "source": {
+            "book": "LLABHSI5"
+          }
+        }
+      }
+    }
+  ],
+  "rites": [
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Agony",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and force one creature you can see within 30 feet to make a Constitution saving throw. On a failure, it has disadvantage on Strength and Dexterity ability checks and saving throws, and each time it makes an attack it takes necrotic damage equal to your Rite Die. This effect ends at the end of your next turn.</p><h3>Empowered Agony</h3><p>This Rite&#x27;s effects last for 1 minute. The affected creature can repeat this saving throw at the end of each of its turns, ending the effect early on a success.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Anxiety",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and curse a creature you can see within 30 feet, making it susceptible to influence. For the next minute, any creature that makes an ability check to influence that creature adds your Rite Die to its roll.</p><h3>Empowered Anxiety</h3><p>The creature must subtract one Rite Die from the first Intelligence, Wisdom, or Charisma saving throw it is forced to make before the end of your next turn.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Binding",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and force one Large or smaller creature that you can see within 30 feet to make a Strength saving throw. On a failure, its speed becomes 0 and it cannot take reactions until the end of your next turn.</p><h3>Empowered Binding</h3><p>You can target a creature of any size with this Rite, and it lasts for 1 minute. Creatures can repeat this saving throw at the end of each of their turns, ending the effects on a success.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Blindness",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When a creature within 30 feet hits with an attack, and you can see both the attacker and the target, you can use your reaction to invoke this Rite. The attacker must subtract your Rite Die from its attack roll, possibly causing it to miss.</p><h3>Empowered Blindness</h3><p>The creature subtracts your Rite Die from all attack rolls until the end of its following turn.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Confusion",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite to curse one creature you can see within 30 feet that is concentrating on a spell. It must make a Wisdom saving throw, or lose concentration.</p><h3>Empowered Confusion</h3><p>The creature must subtract your Rite Die from its Wisdom saving throw to resist this Rite.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Knowledge",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When you learn this Rite you gain knowledge of four Ritual spells. They can be from any spell list, but they must be of a level equal to your Proficiency Bonus or lower. However, to cast these Rituals, you must make a Vital Sacrifice.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Revelation",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When you use Sinister Insight on a creature, you can invoke this Rite to automatically succeed on your ability check.</p><h3>Empowered Revelation</h3><p>Choose one damage Immunity the creature has and turn it into Resistance, or one damage Resistance it has and dispel it. This effect lasts for 1 minute.</p><p>If the creature has no damage Immunities or Resistances, you learn three Sinister Insight characteristics of your choice.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Rite of Siphoning",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you can invoke this Rite and force one creature you touch to make a Charisma saving throw. On a failed save, it takes necrotic damage equal to twice your Rite Die, and half as much on a successful save. You then gain temporary hit points equal to the necrotic damage dealt.</p><h3>Empowered Siphoning</h3><p>The necrotic damage dealt by this Rite is treated as its maximum possible value, in place of rolling.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Rite of the Beast",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this Rite and touch a living Beast, smearing your blood on it. It must succeed on a Charisma saving throw or become enthralled by you for 1 hour. This effect ends early if the Beast is reduced to 0 hit points, or if you use this Blood Rite to enthrall another Beast.</p><p>An enthralled Beast is Friendly to you and your allies and obeys your orders completely. In combat, you share initiative and it acts during your turn. It can move and use its reaction on its own, but it only takes the Dodge action unless you use your bonus action to command it to take an action from its stat block or another action. If you can ride the Beast then it counts as a trained mount for the duration of this Rite.</p><h3>Empowered Beast</h3><p>The Beast remains enthralled by this Blood Rite until the end of your next long rest.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Rite of Bonding",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this Rite and combine a drop of your blood with the blood of a willing creature you touch, forging a dark bond. While that creature remains within 60 feet of you, it has Resistance to all damage, but any time it takes damage you take the same amount of damage.</p><p>The effects of this Rite last for 1 hour, but they end early if you or the other creature are reduced to 0 hit points, or if you are more than 60 feet apart for more than 1 minute.</p><p>You can only enter into one such bond at a time. Using this Rite with another creature instantly ends the previous bond.</p><h3>Empowered Bonding</h3><p>The effects of this Blood Rite last for 8 hours, and only end early if either of you is reduced to 0 hit points or is more than 1 mile apart for more than 1 hour.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Rite of Corrosion",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and choose a creature you can see within 30 feet. It must succeed on a Constitution saving throw or it takes poison damage equal to your Rite Die and is Poisoned for 1 minute. It can repeat this saving throw at the end of each of its turns, ending the effect on a success.</p><h3>Empowered Corrosion</h3><p>The effects of this Blood Rite last until the creature succeeds on the Constitution saving throw, and whenever it fails this Constitution saving throw, it takes poison damage equal to twice your Rite Die.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Rite of Exposure",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite to curse one creature you can see within 30 feet. Any damage dealt to it before the end of your next turn ignores any damage Resistances it has, and treats its damage Immunities as Resistances.</p><h3>Empowered Exposure</h3><p>For the same duration, creatures ignore any of the target&#x27;s condition Immunities. However, it has advantage on saving throws to resist those conditions.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Rite of Marking",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and mark a creature you can see within 30 feet. Until the end of your next turn, you have advantage on all your attack rolls against it.</p><h3>Empowered Marking</h3><p>You add your Rite Die to weapon attack rolls against the creature for the same duration.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "item": {
+        "name": "Rite of the Puppet",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When a creature you can see within 30 feet is slain, you can use your reaction to invoke this Rite to cause the creature to stand up, move up to its walking speed, and make a weapon attack against a creature of your choice.</p><h3>Empowered Puppet</h3><p>The target adds your Rite Die to its attack and damage roll as part of this Blood Rite.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 9,
+      "item": {
+        "name": "Rite of Aggression",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this Rite and touch a willing creature increasing its aggression and granting it the benefits below:</p><ul><li><p>It can make one additional attack whenever it takes the Attack action or when it uses the Multiattack feature.</p></li><li><p>It can take the Dash action as a bonus action.</p></li><li><p>It gains a +2 bonus to its AC and Dexterity saving throws.</p></li></ul><p>If the creature ends its turn and has not damaged another creature, it can choose for this Rite to end or it takes necrotic damage equal to your Rite Die. This Rite can persist for up to 1 minute. Whenever it ends, the creature must succeed on a Constitution saving throw or suffer one level of Exhaustion.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 9,
+      "item": {
+        "name": "Rite of Dread",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and choose a creature that can see or hear you within 30 feet. It must succeed on a Wisdom saving throw or be Frightened of you for 1 minute.</p><p>The Frightened creature must do all it can to move as far from you as possible, using the safest route it can. If it cannot move safely it takes the Dodge action. If it ends its turn and it cannot see you, it repeats this Wisdom saving throw, ending the effects of this Rite on a success.</p><h3>Empowered Dread</h3><p>On a failure, the creature is Stunned for the duration, so long as it can see you. If it takes damage, it can repeat the saving throw, ending the effect on a success.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 9,
+      "item": {
+        "name": "Rite of the Open Grave",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you touch a creature that has died in the past minute, snatching its soul from beyond the grave, returning it to life with 1 hit point. However, a creature returned to life by this Blood Rite gains a permanent death saving throw failure. This effect can only be removed by the remove curse spell or another spell of similar, or greater, power.</p><p>This Rite cannot return a creature to life that died of old age, and it cannot restore a creature&#x27;s missing body parts.</p><h3>Empowered Open Grave</h3><p>The creature does not gain a permanent death saving throw failure, but instead suffers a single level of Exhaustion, which is healed by a long rest.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 9,
+      "item": {
+        "name": "Rite of the Senseless",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As a bonus action, you invoke this Rite and choose a creature you can see within 30 feet. It must succeed on a Constitution saving throw or be Blinded, Deafened, and unable to speak or make sounds for 1 minute. It repeats this saving throw at the end of each of its turns, ending the effect on a success.</p><h3>Empowered Senseless</h3><p>In addition to the other effects of this Blood Rite, the creature&#x27;s speed is also reduced to 0 and it cannot take reactions for the duration.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 13,
+      "item": {
+        "name": "Rite of Decay",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this Rite and choose one creature you can see within 30 feet, attempting to corrupt its blood. It must succeed on a Constitution saving throw or take necrotic damage equal to four times your Rite Die, its speed is halved, and it cannot take reactions.</p><p>As an action, it can repeat this saving throw. On a success this effect ends. On a failure, it takes necrotic damage equal to twice your Rite Die and suffers one level of Exhaustion.</p><h3>Empowered Decay</h3><p>This Rite ignores necrotic Resistance and treats necrotic Immunity as Resistance. Also, a creature killed by this Rite is reduced to a pile of dust.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 13,
+      "item": {
+        "name": "Rite of Nightmares",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this Rite and choose a creature you can see within 30 feet and infect its mind with nightmarish phantasms. It must succeed on a Wisdom saving throw or it takes psychic damage equal to four times your Rite Die and it becomes Frightened of you for 1 minute.</p><p>The creature repeats this saving throw at the end of each of its turns. On a success, this effect ends, but on a failure, it takes psychic damage equal to twice your Rite Die.</p><h3>Empowered Nightmares</h3><p>For the duration, the creature is also Incapacitated and its speed becomes 0.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 13,
+      "item": {
+        "name": "Rite of Thralldom",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this Rite and touch a live Humanoid, smearing a drop of your blood on its face. It must succeed on a Charisma saving throw or become enthralled by you for up to 1 minute. This effect ends early if the target is reduced to 0 hit points, or if you use this Blood Rite on another target.</p><p>An enthralled Humanoid is Friendly to you and obeys your orders completely. In combat it shares your initiative and acts during your turn. It can move and use its reaction on its own, but it only takes the Dodge action on its turn unless you use your bonus action to command it to take one of the actions from its stat block or another action.</p><h3>Empowered Thralldom</h3><p>The target remains enthralled by this Blood Rite for up to 1 hour.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 17,
+      "item": {
+        "name": "Rite of Exsanguination",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this most powerful and ancient Rite and choose a creature you can see within 30 feet, attempting to drain its body of blood. It must make a Constitution saving throw. On a failure, it takes necrotic damage equal to twelve times your Rite Die, and half as much on a success.</p><p>Creatures you have damaged since the beginning of your previous turn have disadvantage on this saving throw.</p><p>You can only invoke this Rite once per short or long rest. You cannot circumvent this restriction with a Vital Sacrifice.</p><h3>Empowered Exsanguination</h3><p>This Rite ignores necrotic Resistance and treats necrotic Immunity as Resistance. Any creature killed by this Rite is reduced to a pile of dust.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 17,
+      "item": {
+        "name": "Rite of Reaping",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this most powerful and ancient Rite and draw blood toward you. Creatures of your choice within 60 feet must make a Constitution saving throw. On a failure, they take necrotic damage equal to five times your Rite Die, and half as much damage on a success.</p><p>Creatures you have damaged since the beginning of your previous turn have disadvantage on this saving throw.</p><p>You can only invoke this Rite once per short or long rest. You cannot circumvent this restriction with a Vital Sacrifice.</p><h3>Empowered Reaping</h3><p>This Rite ignores necrotic Resistance and treats necrotic Immunity as Resistance. Any creature killed by this Rite is reduced to a pile of dust.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 17,
+      "item": {
+        "name": "Rite of Rejuvenation",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>As an action, you invoke this most powerful and ancient Rite and touch another living and willing creature, granting it an increase in stamina at the cost of its health. It instantly gains all the benefits of a short rest, including the ability to expend its Hit Dice to regain hit points. However, the maximum life span of the creature is permanently reduced by 1 year and 1 day, and it suffers 1 level of Exhaustion.</p><p>You can only invoke this Rite once per short or long rest. You cannot circumvent this restriction with a Vital Sacrifice.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2",
+          "uses": {
+            "spent": 0,
+            "max": "1",
+            "recovery": [
+              {
+                "period": "sr",
+                "type": "recoverAll"
+              }
+            ]
+          }
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    }
+  ],
+  "styles": [
+    {
+      "level": 2,
+      "item": {
+        "name": "Archery",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You gain a +1 bonus to attack rolls with ranged weapons, and your attacks with ranged weapons ignore half-cover and treat three-quarters cover as half cover.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Balanced Fighting",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to your weapon damage rolls. You can use a shield and still gain the benefits of this Fighting Style.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Dual Wielding",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>When you are two-weapon fighting, you can make your off-hand attack as part of your Attack action instead of your bonus action. However, when you do so, you cannot also make an attack with your bonus action on that turn.</p><p>You also add your ability modifier to the damage of your off-hand attacks when two-weapon fighting.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Featherweight Fighting",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Whenever you are unarmed or wielding only light weapons, your walking speed increases by 10 feet and you gain a +1 bonus to your damage rolls with light weapons and unarmed strikes.</p><p>If you are wearing medium or heavy armor or a shield, you cannot benefit from this Fighting Style.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Great Weapon Fighting",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Whenever you deal damage to a target with a heavy melee weapon attack, you treat any of the weapon&#x27;s damage dice as their average roll if you rolled lower, as shown here: d4 (2), d6 (3), d8 (4), d10 (5), d12 (6).</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Hurler",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You can draw a single thrown weapon as part of any ranged attack you make with it, and the range of your thrown weapon attacks is doubled.</p><p>When you are wielding only thrown weapons, you can make a single ranged attack with a thrown weapon as a bonus action on each of your turns.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Melee Marksman",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>Having a Hostile creature within 5 feet of you does not impose disadvantage on your ranged weapon attacks, so long as you are also attacking a target within 5 feet.</p><p>When you make a ranged weapon attack against a creature within 5 feet, it cannot target you with opportunity attacks for the rest of the turn regardless if you hit or missed your attack.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Polearm Fighting",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>You gain a +1 bonus to damage rolls with glaives, halberds, pikes, quarterstaffs, and spears so long as you are wielding only that weapon and no shield. When doing so, creatures provoke an opportunity attack from you when they enter or move within your reach with that weapon.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "item": {
+        "name": "Versatile Fighting",
+        "type": "feat",
+        "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
+        "system": {
+          "description": {
+            "value": "<p>While wielding a single versatile weapon and no shield, you gain a +1 bonus to your attack rolls with that weapon. While doing so, you can use your bonus action to make a grapple or shove attack, or to take the Use an Object action.</p>"
+          },
+          "source": {
+            "book": "LLABHSI5",
+            "rules": "2014",
+            "custom": "LaserLlama Alternate Blood Hunter v2.2.0 (Wisdom)"
+          },
+          "type": {
+            "value": "class",
+            "subtype": ""
+          },
+          "requirements": "Alternate Blood Hunter 2"
+        },
+        "flags": {
+          "llabh-salt-iron-automation": {
+            "createdByVersion": "5.0.0"
+          }
+        }
+      }
+    }
+  ],
+  "scales": [
+    {
+      "_id": "1266d05e389f8f86",
+      "type": "ScaleValue",
+      "title": "Rite Die",
+      "configuration": {
+        "identifier": "rite-die",
+        "type": "dice",
+        "scale": {
+          "2": {
+            "number": 1,
+            "faces": 4
+          },
+          "5": {
+            "number": 1,
+            "faces": 6
+          },
+          "11": {
+            "number": 1,
+            "faces": 8
+          },
+          "17": {
+            "number": 1,
+            "faces": 10
+          }
+        }
+      },
+      "value": {}
+    },
+    {
+      "_id": "1eeda9b31d06ef04",
+      "type": "ScaleValue",
+      "title": "Blood Rites Known",
+      "configuration": {
+        "identifier": "rites-known",
+        "type": "number",
+        "scale": {
+          "2": {
+            "value": 2
+          },
+          "5": {
+            "value": 3
+          },
+          "9": {
+            "value": 4
+          },
+          "13": {
+            "value": 5
+          },
+          "17": {
+            "value": 6
+          }
+        }
+      },
+      "value": {}
+    }
+  ]
+}
