@@ -1,12 +1,11 @@
 {
   "id": "llabh-salt-iron-automation",
   "title": "Alternate Blood Hunter — Salt & Iron Automation",
-  "description": "Wisdom-based LaserLlama Alternate Blood Hunter v2.2.0 automation for Call From the Deep. Configure an existing character with the included macro.",
   "version": "5.0.0",
-  "authors": [{"name": "Pedro / Codex"}],
-  "compatibility": {"minimum": "13", "verified": "13.351", "maximum": "13"},
-  "relationships": {"systems": [{"id": "dnd5e", "type": "system", "compatibility": {"minimum": "5.3.3", "maximum": "5.3.3"}}]},
-  "esmodules": ["scripts/main.mjs"],
-  "socket": true,
-  "license": "PERSONAL-USE.txt"
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "manifest": "https://raw.githubusercontent.com/filosofojb/Laser-Llamma-Alternate-Blood-Hunter/main/module.json",
+  "download": "https://github.com/filosofojb/Laser-Llamma-Alternate-Blood-Hunter/archive/refs/heads/main.zip"
 }
