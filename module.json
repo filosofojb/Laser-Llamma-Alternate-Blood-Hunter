@@ -1,11 +1,14 @@
 {
   "id": "llabh-salt-iron-automation",
   "title": "Alternate Blood Hunter — Salt & Iron Automation",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
   },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
   "manifest": "https://raw.githubusercontent.com/filosofojb/Laser-Llamma-Alternate-Blood-Hunter/main/module.json",
   "download": "https://github.com/filosofojb/Laser-Llamma-Alternate-Blood-Hunter/archive/refs/heads/main.zip"
 }
