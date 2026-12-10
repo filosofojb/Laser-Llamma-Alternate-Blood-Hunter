@@ -50,7 +50,7 @@ export function createConfiguration(api) {
  }  
  if(!actor?.isOwner)throw new Error("You must own this character.");  
  if(!level(actor)||!saltIron(actor))throw new Error("The character must already have Alternate Blood Hunter and Order of Salt & Iron.");  
- if(!/call\s*from\s*the\s*deep/i.test(game.world.title))throw new Error("This campaign package expects a world titled Call From the Deep. Confirm the correct campaign before configuring it.");  
+//if(!/call\s*from\s*the\s*deep/i.test(game.world.title))throw new Error("This campaign package expects a world titled Call From the Deep. Confirm the correct campaign before configuring it.");  
  const accepted=await api.confirm({title:"Configure Blood Hunter — Call From the Deep",content:`Character: <b>${api.escape(actor.name)}</b><br>Server: ${api.escape(location.host)}<br>World: ${api.escape(game.world.title)} (${api.escape(game.world.id)})<br>Foundry ${game.version}; dnd5e ${game.system.version}.<p>A full Actor JSON backup will be downloaded before changing feature activities and adding missing level features. Class levels, inventory, other effects, and existing choices are preserved.</p>`});  
  if(!accepted)return;  
  saveDataToFile(JSON.stringify(actor.toObject(),null,2),"application/json",`BACKUP-${actor.id}-before-blood-hunter-v5-${Date.now()}.json`);  
