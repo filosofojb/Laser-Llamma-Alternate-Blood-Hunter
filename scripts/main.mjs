@@ -135,15 +135,9 @@ async function perform(actor,action,feature,targets){
 }
 function requireTarget(targets){if(targets.length!==1)throw new Error("Target exactly one creature before using this activity.");}
 
-async function use(actor,action,feature=null,targets=[...game.user.targets].map(t=>t.actor).filter(Boolean)){
-  if(!actor.isOwner)throw new Error("You must own the Blood Hunter.");
-  if(primaryGM()&&!game.user.isGM){
-    const requestId=foundry.utils.randomID();
-    game.socket.emit(`module.${ID}`,{kind:"request",requestId,userId:game.user.id,actorUuid:actor.uuid,featureId:feature?.id??null,action,targets:targets.map(a=>a.uuid)});
-    ui.notifications.info("Blood Hunter request sent to the active GM. The GM resolves choices and effects.");return;
-  }
-  if(!game.user.isGM&&targets.some(t=>!t.isOwner))throw new Error("An active GM is required to automate effects on creatures you do not own.");
-  return queue(actor,()=>perform(actor,action,feature,targets));
+async function use(actor, action, feature = null, targets = [...game.user.targets].map(t => t.actor).filter(Boolean)) {
+  if (!actor.isOwner) throw new Error("You must own the Blood Hunter.");
+  return queue(actor, () => perform(actor, action, feature, targets));
 }
 api.use=use;
 
