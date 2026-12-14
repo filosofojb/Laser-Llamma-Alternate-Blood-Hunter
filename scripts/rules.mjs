@@ -1,5 +1,5 @@
 export const ID = "llabh-salt-iron-automation";
-export const VERSION = "5.0.0";
+export const VERSION = "5.0.5";
 export const names = {
   sacrifice:"Blood Rites",offering:"Crimson Offering",brand:"Crimson Brand",control:"Vital Control",
   spectral:"Spectral Nature",exorcist:"Warrior Exorcist",lore:"Hunter's Bane"
