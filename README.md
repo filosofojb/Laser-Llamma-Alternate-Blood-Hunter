@@ -5,7 +5,7 @@
 
 Automação para a subclasse **Order of Salt & Iron** do **Alternate Blood Hunter** de LaserLlama no Foundry VTT. Use as atividades da ficha para invocar ritos, calcular o custo de *Vital Sacrifice* e controlar efeitos como *Crimson Brand* e *Spectral Nature*.
 
-[Instalação](#instalação) · [Configuração da ficha](#configuração-da-ficha) · [Uso na mesa](#uso-na-mesa) · [Dúvidas frequentes](#dúvidas-frequentes)
+[Instalação](#instalação) · [Configuração da ficha](#configuração-da-ficha) · [Uso na mesa](#uso-na-mesa) · [Dúvidas frequentes](#dúvidas-frequentes) · [Histórico de branches e versões](BRANCHES.md)
 
 ## Requisitos
 
