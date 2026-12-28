@@ -1,7 +1,7 @@
 import {ID,VERSION,level,faces,dc,enabled,has,item,sourceFromDamage,turnStamp} from "./rules.mjs";
 import {createResources} from "./resources.mjs";
 import {createEffects,ownEffects,change,riteFormula,durationData} from "./effects.mjs";
-import {createRites,RITES} from "./rites.mjs";
+import {createRites,riteName} from "./rites.mjs";
 import {createConfiguration} from "./configure.mjs";
 import {createMidiBridge} from "./midi-bridge.mjs";
 
@@ -102,7 +102,9 @@ async function exorcist(actor,target){
 }
 async function panel(actor,targets){
   const options=[{value:"die",label:"Roll a Rite Die / situational bonus"},{value:"repeat",label:"Repeat a conditional Rite saving throw"},{value:"locate",label:"Locate the branded creature"},{value:"anchor",label:"Resolve branded teleportation"},{value:"shunt",label:"Apply spectral shunting damage"},{value:"offering-end",label:"End an Offering"},{value:"spectral-end",label:"End Spectral State"}];
-  const action=await choose({title:"Blood Hunter Automation",options});if(action!==null)return perform(actor,action,null,targets);
+  if(level(actor)>=2)options.push({value:"rite",label:"Invoke Rite"},{value:"sacrifice",label:"Vital Sacrifice"});
+  if(level(actor)>=7)options.push({value:"specialist",label:"Curse Specialist — choose additional Rite use"});
+  const action=await api.choose({title:"Blood Hunter Automation",options});if(action!==null)return perform(actor,action,null,targets);
 }
 async function perform(actor,action,feature,targets){
   if(!compatible()||!enabled(actor))throw new Error("Configure an eligible Salt & Iron character in Foundry v13 / dnd5e 5.3.3 first.");
@@ -123,7 +125,7 @@ async function perform(actor,action,feature,targets){
     case "insight":requireTarget(targets);return insight(actor,targets[0]);
     case "exorcist":requireTarget(targets);return exorcist(actor,targets[0]);
     case "specialist":return api.configuration.specialist(actor);
-    case "rite":if(!feature||!RITES[feature.name.replace(/^Rite of /,"")])throw new Error("Use a known Blood Rite feature.");return api.rites.invoke(actor,feature,targets);
+    case "rite":return api.rites.invoke(actor,feature,targets);
     case "repeat":requireTarget(targets);return api.rites.repeat(actor,targets[0]);
     case "shunt":{
       const feet=await choose({title:"Spectral shunting distance — nearest unoccupied space",options:Array.from({length:20},(_,i)=>({value:String((i+1)*5),label:`${(i+1)*5} feet`}))});if(feet===null)return;
@@ -217,10 +219,13 @@ function damageRoll(config,roll,index){
 
 function installHooks(){
   Hooks.on("dnd5e.preUseActivity",activity=>{
-    if(activity.activation?.type==="reaction"&&[...(activity.actor?.effects??[])].some(e=>!e.disabled&&e.getFlag(ID,"noReactions"))){ui.notifications.warn("A Blood Rite prevents this creature from taking reactions.");return false;}
-    const action=activity.item?.getFlag(ID,"actions")?.[activity.id];if(!action)return;
-    if(!activity.actor){ui.notifications.warn("Use this Blood Hunter feature from a character sheet.");return false;}
-    void use(activity.actor,action,activity.item).catch(error);return false;
+    const actor=activity.actor??activity.item?.actor;
+    if(activity.activation?.type==="reaction"&&[...(actor?.effects??[])].some(e=>!e.disabled&&e.getFlag(ID,"noReactions"))){ui.notifications.warn("A Blood Rite prevents this creature from taking reactions.");return false;}
+    let action=activity.item?.getFlag(ID,"actions")?.[activity.id];
+    if(!action&&activity.name==="Invoke Rite"&&enabled(actor)&&(riteName(activity.item)||activity.item?.name==="Blood Rites"))action="rite";
+    if(!action)return;
+    if(!actor){ui.notifications.warn("Use this Blood Hunter feature from a character sheet.");return false;}
+    void use(actor,action,activity.item).catch(error);return false;
   });
   Hooks.on("dnd5e.preRestCompleted",api.resources.preRest);
   Hooks.on("dnd5e.preLongRest",(actor,config)=>{if(enabled(actor)&&level(actor)>=18&&(config.duration??480)>=480)config.duration=360;});
@@ -229,7 +234,7 @@ function installHooks(){
     void queue(actor,async()=>{
       for(const target of actors())for(const e of [...target.effects])if(e.getFlag(ID,"sourceUuid")===actor.uuid&&e.getFlag(ID,"untilLongRest")&&target.isOwner)await e.delete();
       if(!game.user.isGM&&primaryGM())game.socket.emit(`module.${ID}`,{kind:"longRest",userId:game.user.id,actorUuid:actor.uuid});
-      if(level(actor)>=7)await api.configuration.specialist(actor);
+      if(level(actor)>=7)await api.configuration.specialist(actor,{automatic:true});
     }).catch(error);
   });
   Hooks.on("dnd5e.preCalculateDamage",api.effects.preDamage);

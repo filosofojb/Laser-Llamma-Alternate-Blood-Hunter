@@ -1,15 +1,17 @@
 import {ID,VERSION,level,saltIron} from "./rules.mjs";  
-import {RITES,riteName} from "./rites.mjs";  
+import {RITES,riteName,riteOptions} from "./rites.mjs";
+import {riteUses} from "./resources.mjs";
   
-export const activitiesFor = name => {  
- if(name.startsWith("Rite of ")){  
- const short=riteName(name),bonus=["Agony","Anxiety","Binding","Confusion","Corrosion","Exposure","Marking","Dread","the Senseless"];  
- const activation=bonus.includes(short)?"bonus":["Blindness","the Puppet"].includes(short)?"reaction":["Knowledge","Revelation"].includes(short)?"special":"action";  
+export const activitiesFor = feature => {
+ const short=riteName(feature),name=typeof feature==="string"?feature:feature.name;
+ if(short){
+ const bonus=["Agony","Anxiety","Binding","Confusion","Corrosion","Exposure","Marking","Dread","the Senseless"];
+ const activation=bonus.includes(short)?"bonus":RITES[short].reaction?"reaction":["Knowledge","Revelation"].includes(short)?"special":"action";
  return [["Invoke Rite","rite",activation]];  
  }  
  return {  
  "Hunter's Bane":[["Sinister Insight","insight","bonus"]],  
- "Blood Rites":[["Vital Sacrifice","sacrifice","special"],["Roll Rite Die","die","special"]],  
+ "Blood Rites":[["Vital Sacrifice","sacrifice","special"],["Roll Rite Die","die","special"],["Invoke Rite","rite","special"]],
  "Crimson Offering":[["Crimson Offering","offering","bonus"],["End Crimson Offering","offering-end","special"]],  
  "Crimson Brand":[["Place Crimson Brand","brand","special"],["Locate Branded Creature","locate","special"]],  
  "Crimson Anchor":[["Resolve Branded Teleport","anchor","special"]],  
@@ -29,8 +31,9 @@ export const activitiesFor = name => {
 export function nativeActivity(name,action,id) {  
  return {_id:id,type:"utility",name,activation:{type:action??"special",value:1},consumption:{spellSlot:false,targets:[]},description:{chatFlavor:"Handled by Alternate Blood Hunter — Salt & Iron Automation."}};  
 }  
-export function useConfiguration(name,lvl,specialist=false) {  
- if(name.startsWith("Rite of ")&&name!=="Rite of Knowledge")return {max:String(specialist?2:1),recovery:[{period:"sr",type:"recoverAll"}]};  
+export function useConfiguration(feature,lvl,specialist=false) {
+ const short=riteName(feature),name=typeof feature==="string"?feature:feature.name;
+ if(short&&short!=="Knowledge")return {max:String(specialist?2:1),recovery:[{period:"sr",type:"recoverAll"}]};
  if(name==="Spectral Nature")return {max:"max(1, @abilities.wis.mod)",recovery:[{period:"lr",type:"recoverAll"}]};  
  if(["Crimson Brand","Warrior Exorcist"].includes(name))return {max:"1",recovery:[{period:"sr",type:"recoverAll"}]};  
  if(name==="Crimson Offering")return {max:lvl>=6?"1":"0",recovery:[{period:"sr",type:"recoverAll"}]};  
@@ -66,14 +69,20 @@ export function createConfiguration(api) {
  if(actor.items.some(i=>i.name===feature.item.name))continue;  
  toCreate.push(foundry.utils.deepClone(feature.item));  
  }  
- const known=actor.items.filter(i=>RITES[riteName(i.name)]);  
- const required=lvl>=17?6:lvl>=13?5:lvl>=9?4:lvl>=5?3:lvl>=2?2:0;  
- const selected=[];  
- for(let n=known.length;n<required;n++){  
- const options=bundle.rites.filter(f=>f.level<=lvl&&!known.some(i=>i.name===f.item.name)&&!selected.some(f2=>f2.item.name===f.item.name));  
- const choice=await api.choose({title:`Choose known Blood Rite ${n+1} of ${required}`,options:options.map(f=>({value:f.item.name,label:f.item.name}))});  
- if(choice===null)throw new Error("Setup cancelled before changing the character. Select known Rites to finish setup.");  
- const feature=options.find(f=>f.item.name===choice);selected.push(feature);toCreate.push(foundry.utils.deepClone(feature.item));  
+ const known=new Set(actor.items.map(riteName).filter(Boolean));
+ const limit=lvl>=17?6:lvl>=13?5:lvl>=9?4:lvl>=5?3:lvl>=2?2:0;
+ while(known.size<limit){
+   const available=bundle.rites.filter(f=>f.level<=lvl&&!known.has(riteName(f.item)));
+   if(!available.length)break;
+   const choice=await api.choose({
+     title:`Add Blood Rite to sheet (optional, ${known.size+1} of ${limit})`,
+     content:"You can invoke Rites from Automation Controls without adding them to the sheet.",
+     options:[{value:"skip",label:"Skip remaining Rites"},...available.map(f=>({value:f.item.name,label:f.item.name}))]
+   });
+   if(choice===null||choice==="skip")break;
+   const {item}=available.find(f=>f.item.name===choice);
+   known.add(riteName(item));
+   toCreate.push(foundry.utils.deepClone(item));
  }  
  if(!actor.items.some(i=>bundle.styles.some(f=>f.item.name===i.name))){  
  const style=await api.choose({title:"Choose your existing Blood Hunter Fighting Style",options:bundle.styles.map(f=>({value:f.item.name,label:f.item.name}))});  
@@ -83,11 +92,15 @@ export function createConfiguration(api) {
  const originals=foundry.utils.deepClone(actor.getFlag(ID,"originals")??{});  
  const created=toCreate.length?await actor.createEmbeddedDocuments("Item",toCreate):[];  
  const createdIds=[...new Set([...(actor.getFlag(ID,"createdItems")??[]),...created.map(i=>i.id)])];  
+ const specialist=lvl>=7?riteName(actor.getFlag(ID,"specialistRite")):null;
  for(const feature of actor.items){  
- const actions=activitiesFor(feature.name),uses=useConfiguration(feature.name,lvl,actor.getFlag(ID,"specialistRite")===feature.name);  
+ if(feature.type!=="feat")continue;
+ const short=riteName(feature);
+ const actions=activitiesFor(feature),uses=useConfiguration(feature,lvl,short&&short===specialist);
  if(!actions.length&&!uses)continue;  
  if(!originals[feature.id])originals[feature.id]={activities:foundry.utils.deepClone(feature._source.system.activities??{}),uses:foundry.utils.deepClone(feature._source.system.uses??{}),flags:foundry.utils.deepClone(feature._source.flags?.[ID]??{})};  
  const update={};  
+ if(short)update[`flags.${ID}.riteKey`]=short;
  if(actions.length){  
  const activityData={},mapping={};  
  for(const [name,action,activation] of actions){const id=foundry.utils.randomID();activityData[id]=nativeActivity(name,activation,id);mapping[id]=action;}  
@@ -96,6 +109,7 @@ export function createConfiguration(api) {
  update[`flags.${ID}.actions`]=mapping;  
  }  
  if(uses){update["system.uses.max"]=uses.max;update["system.uses.recovery"]=uses.recovery;}  
+ if(short&&uses)update["system.uses.spent"]=riteUses(actor,short,feature).spent;
  await feature.update(update);  
  }  
  const cls=actor.items.find(i=>i.type==="class"&&(i.system.identifier==="alternate-blood-hunter"||/alternate blood hunter/i.test(i.name)));  
@@ -126,13 +140,19 @@ export function createConfiguration(api) {
  return actor;  
  }  
  async function refreshUses(actor) {  
- for(const feature of actor.items){const uses=useConfiguration(feature.name,level(actor),actor.getFlag(ID,"specialistRite")===feature.name);if(uses)await feature.update({"system.uses.max":uses.max,"system.uses.recovery":uses.recovery});}  
+ const lvl=level(actor),specialist=lvl>=7?riteName(actor.getFlag(ID,"specialistRite")):null;
+ for(const feature of actor.items){
+   if(feature.type!=="feat")continue;
+   const uses=useConfiguration(feature,lvl,specialist&&riteName(feature)===specialist);
+   if(uses)await feature.update({"system.uses.max":uses.max,"system.uses.recovery":uses.recovery});
+ }
  }  
- async function specialist(actor) {  
+ async function specialist(actor,{automatic=false}={}) {
  if(level(actor)<7)throw new Error("Curse Specialist requires level 7.");  
  if(actor.getFlag(ID,"specialistCanChoose")===false)throw new Error("Choose the additional Rite at the end of your next Long Rest. The current choice is already set.");  
- const rites=actor.items.filter(i=>RITES[riteName(i.name)]&&i.name!=="Rite of Knowledge");  
- const name=await api.choose({title:"Curse Specialist — one known Rite",options:rites.map(i=>({value:i.name,label:i.name}))});if(name===null)return;  
+ const options=riteOptions(actor,{specialist:true});
+ if(automatic&&!options.some(o=>o.linked))return;
+ const name=await api.choose({title:"Curse Specialist — one known Rite",options});if(name===null)return;
  await actor.setFlag(ID,"specialistRite",name);await actor.setFlag(ID,"specialistCanChoose",false);await refreshUses(actor);  
  await api.chat(actor,`Curse Specialist: ${name} gains one additional free invocation. Selection changes at the end of the next Long Rest.`);  
  }  

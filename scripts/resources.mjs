@@ -1,4 +1,17 @@
-import {ID,level,faces,wisdom,item,readSourceHp,sacrificePlan,enabled} from "./rules.mjs";
+import {ID,level,faces,wisdom,item,readSourceHp,sacrificePlan,enabled,slug} from "./rules.mjs";
+
+// The sheet counter is authoritative while the same item is present. Keep
+// its last charge on the actor too, so adding/removing an item grants no use.
+export function riteUses(actor,short,feature) {
+  const record=actor.getFlag(ID,"riteUses")?.[slug(short)];
+  const nativeMax=Number(feature?.system?.uses?.max??0);
+  const nativeSpent=Number(feature?.system?.uses?.spent??0);
+  const useItem=nativeMax>0?feature:null;
+  const specialist=level(actor)>=7&&actor.getFlag(ID,"specialistRite")===`Rite of ${short}`;
+  const max=Math.max(useItem?nativeMax:0,specialist?2:1);
+  const spent=useItem?.id&&record?.itemId===useItem.id?nativeSpent:Math.max(nativeSpent,record?.spent??0);
+  return {useItem,max,spent};
+}
 
 export function createResources(api) {
   async function rollRite(actor,{count=1,preferHigh=true,choose=false}={}) {
@@ -38,40 +51,54 @@ export function createResources(api) {
     const plan=sacrificePlan({hp,sourceTempMax:readSourceHp(actor).tempmax,amount,useTemporary,maxOnly});
     return {...plan,count,dice,control,controlSpent,reason,maxOnly};
   }
-  async function commit(actor,plan,{useItem=null,spent=null}={}) {
+  async function commit(actor,plan,{useItem=null,spent=null,rite=null,max=null}={}) {
     const source=readSourceHp(actor);
     const previous={"system.attributes.hp.tempmax":Number(source.tempmax??0),"system.attributes.hp.value":Number(source.value??actor.system.attributes.hp.value),"system.attributes.hp.temp":Number(source.temp??0),[`flags.${ID}.vitalReduction`]:Number(actor.getFlag(ID,"vitalReduction")??0)};
     const changes=[];
-    const updateUse=async(document,next)=>{
-      const old=Number(document.system.uses.spent??0);
-      await document.update({"system.uses.spent":next});changes.push({document,old});
+    const updateUse=async(document,next,limit=null)=>{
+      const old={"system.uses.spent":Number(document.system.uses.spent??0)};
+      const update={"system.uses.spent":next};
+      // A rite added after Curse Specialist was chosen may still have the base limit.
+      if(limit!==null&&limit>Number(document.system.uses.max)){
+        old["system.uses.max"]=document._source.system.uses.max;
+        update["system.uses.max"]=String(limit);
+      }
+      await document.update(update);changes.push({document,old});
     };
     try {
       if(plan.controlSpent!==null)await updateUse(plan.control,plan.controlSpent);
-      if(useItem&&spent!==null)await updateUse(useItem,spent);
-      if(plan.amount||plan.maxOnly){
-        await actor.update({...plan.updates,[`flags.${ID}.vitalReduction`]:previous[`flags.${ID}.vitalReduction`]+plan.amount});
-      }
+      if(useItem&&spent!==null)await updateUse(useItem,spent,rite?max:null);
+      const updates={};
+      if(rite&&spent!==null)updates[`flags.${ID}.riteUses.${slug(rite)}`]={spent,itemId:useItem?.id??null};
+      if(plan.amount||plan.maxOnly)Object.assign(updates,plan.updates,{[`flags.${ID}.vitalReduction`]:previous[`flags.${ID}.vitalReduction`]+plan.amount});
+      if(Object.keys(updates).length)await actor.update(updates);
     }catch(error){
       await actor.update(previous).catch(()=>{});
-      for(const change of changes.reverse())await change.document.update({"system.uses.spent":change.old}).catch(()=>{});
+      for(const change of changes.reverse())await change.document.update(change.old).catch(()=>{});
       throw error;
     }
     if(plan.amount)await api.chat(actor,`${plan.reason}: maximum HP reduced by ${plan.amount}; current/temporary HP updated. These reductions end after a Long Rest.`);
     return plan;
   }
   async function sacrifice(actor,options={}) {return commit(actor,await prepareSacrifice(actor,options));}
-  async function pay(actor,feature,{empowered=false,forcedSacrifices=0,allowRepeat=true,reason=feature?.name??"Blood Hunter feature",maxOnly=false}={}) {
-    let free=Boolean(feature)&&Number(feature.system.uses.max??0)>Number(feature.system.uses.spent??0);
+  async function pay(actor,feature,{rite=null,empowered=false,forcedSacrifices=0,allowRepeat=true,reason=feature?.name??"Blood Hunter feature",maxOnly=false}={}) {
+    const {useItem,max,spent}=rite?riteUses(actor,rite,feature):{
+      useItem:feature,max:Number(feature?.system.uses.max??0),spent:Number(feature?.system.uses.spent??0)
+    };
+    const free=spent<max;
     if(!free&&!allowRepeat)throw new Error(`${reason} has no uses remaining until its required rest.`);
     const repeats=free?0:1;
     const plan=await prepareSacrifice(actor,{count:forcedSacrifices+repeats+(empowered?1:0),reason,maxOnly});
-    return commit(actor,plan,{useItem:free?feature:null,spent:free?Number(feature.system.uses.spent??0)+1:null});
+    return commit(actor,plan,{useItem,spent:free?spent+1:null,rite,max});
   }
-  function preRest(actor,result,config) {
-    if(!enabled(actor)||!(result.longRest||result.type==="long"||config.type==="long"))return;
-    const reduction=Number(actor.getFlag(ID,"vitalReduction")??0);
+  function preRest(actor,result,config={}) {
+    if(!enabled(actor))return;
+    const type=result.type??config.type??(result.longRest?"long":"short");
+    if(type!=="long"&&type!=="short")return;
     result.updateData??={};
+    if(actor.getFlag(ID,"riteUses"))result.updateData[`flags.${ID}.-=riteUses`]=null;
+    if(type!=="long")return;
+    const reduction=Number(actor.getFlag(ID,"vitalReduction")??0);
     if(reduction>0){
       const path="system.attributes.hp.tempmax";
       if(config.recoverTempMax===false){

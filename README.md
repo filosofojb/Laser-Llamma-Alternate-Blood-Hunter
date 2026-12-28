@@ -43,7 +43,7 @@ Para atualizar, use **Update** na lista de módulos do Foundry. A versão do pac
    ```
 
 3. Confira o personagem, o servidor e o mundo na janela de confirmação. Confirme e verifique se o navegador baixou o backup.
-4. Escolha a perícia, os ritos conhecidos e o estilo de luta quando o assistente solicitar. Aguarde a mensagem de conclusão no chat.
+4. Escolha a perícia e o estilo de luta quando o assistente solicitar. **Adicionar ritos à ficha é opcional.** Para continuar sem adicionar mais ritos, escolha **Skip remaining Rites** ou feche a janela de escolha de ritos. As escolhas anteriores serão mantidas. Aguarde a mensagem de conclusão no chat.
 
 **Teste rápido.** Na ficha, abra **Blood Hunter Automation → Automation Controls → Roll a Rite Die / situational bonus**. A rolagem deve aparecer no chat sem gastar um uso de rito nem reduzir os pontos de vida.
 
@@ -51,17 +51,22 @@ Para atualizar, use **Update** na lista de módulos do Foundry. A versão do pac
 
 Marque os alvos na cena antes de abrir uma atividade que afete outras criaturas. Mantenha o mestre conectado para acompanhar os efeitos em outras fichas e as mudanças de turno.
 
+**Para invocar sem vincular itens**, abra **Blood Hunter Automation → Automation Controls → Invoke Rite**. O menu mostra os ritos disponíveis para o seu nível e informa os usos gratuitos restantes ou o custo da próxima invocação. Escolha um dos ritos que o personagem conhece. O módulo deixa essa decisão com a mesa e não adiciona o rito à ficha.
+
+Em uma ficha já configurada, o painel ganha essa opção ao recarregar o mundo com o módulo atualizado. Para adicionar o atalho **Invoke Rite** ao item **Blood Rites** existente, execute a macro de configuração novamente.
+
 | Na ficha | O que fazer |
 | --- | --- |
-| **Blood Rites** | Use **Roll Rite Die** para rolar o dado ou **Vital Sacrifice** para fazer um sacrifício avulso. |
-| **Rite of …** | Abra um rito conhecido e escolha **Invoke Rite**. Se o rito permitir, decida se quer potencializá-lo. |
+| **Blood Rites** | Use **Invoke Rite** para escolher um rito, **Roll Rite Die** para rolar o dado ou **Vital Sacrifice** para fazer um sacrifício avulso. Essas opções também ficam em **Automation Controls**. |
+| **Rite of …** | Escolha **Invoke Rite** diretamente na habilidade, mesmo sem o item **Blood Rites**. Se o rito permitir, decida se quer potencializá-lo. |
+| **Curse Specialist** | A partir do nível 7, escolha o uso adicional pela habilidade ou pelo painel. Sem ritos elegíveis na ficha, use o painel após o descanso longo. |
 | **Crimson Offering** | Ative a oferenda ou use **End Crimson Offering** para encerrá-la. |
 | **Crimson Brand** | Use **Place Crimson Brand** para marcar uma criatura e **Locate Branded Creature** para consultar sua direção. |
 | **Spectral Nature** | Entre ou saia do estado espectral com **Enter Spectral State** ou **End Spectral State**. |
 | **Blood Hunter Automation** | Use **Repeat Rite Save** para repetir uma salvaguarda quando o rito permitir. |
 
 > [!TIP]
-> Os 24 ritos têm suas próprias atividades. Ao usar **Invoke Rite**, o módulo já desconta os usos e aplica o custo em pontos de vida quando necessário. Evite acionar **Vital Sacrifice** separadamente para o mesmo rito.
+> Cada rito tem seu próprio contador. O painel e a atividade do rito compartilham os mesmos usos, recuperados em descansos curtos e longos. **Invoke Rite** já aplica o custo em pontos de vida quando necessário. Evite acionar **Vital Sacrifice** separadamente para o mesmo rito. Em **Rite of Knowledge**, você pode resolver manualmente um dos quatro rituais concedidos se ele estiver fora da ficha.
 
 Algumas decisões ficam com o mestre, como confirmar se o alvo pode ver ou ouvir o personagem e determinar a direção de uma criatura marcada fora da cena.
 
